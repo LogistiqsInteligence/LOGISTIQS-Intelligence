@@ -1,7 +1,7 @@
 import { Resend } from "resend";
 
 const EMAIL_FROM =
-  process.env.EMAIL_FROM || "LOGISTIQS Intelligence <noreply@logistiqs.co.za>";
+  process.env.EMAIL_FROM || "LOGISTIQS Intelligence <hello@logistiqs.live>";
 
 let resendClient: Resend | null = null;
 
